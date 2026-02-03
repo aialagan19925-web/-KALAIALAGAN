@@ -1,0 +1,5 @@
+{
+  "name": "CA GST Billing Pro",
+  "description": "A professional GST-compliant billing application for CA offices featuring master data management, automatic tax calculations, and A4 print-ready tax invoices.",
+  "requestFramePermissions": []
+}
